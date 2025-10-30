@@ -1,3 +1,0 @@
-[submodule "ThirdParty/dfu-util"]
-	path = ThirdParty/dfu-util
-	url = https://gitlab.com/dfu-util/dfu-util.git
